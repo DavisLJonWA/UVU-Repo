@@ -15,6 +15,7 @@ MonoBehaviour:
   sightRange: 15
   sightFov: 100
   loseSightTime: 3
+  perceptionInterval: 0.1
   hearingSensitivity: 1
   catchDistance: 1.2
   decisionInterval: 0.25
@@ -22,8 +23,8 @@ MonoBehaviour:
   randomChance: 0.191
   waypointChance: 0.823
   waypointCooldown: 11
-  wanderSpeed: 3
-  chaseSpeed: 6
+  wanderSpeed: 1
+  chaseSpeed: 3
   shoveStrength: 3
   fearful: 0
   stalker: 0
